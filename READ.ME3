@@ -1,0 +1,42 @@
+# Random Password Generator
+
+## 📌 Project Overview
+This project is a Random Password Generator developed in Python as part of the DecodeLabs Python Internship (Project 3).
+
+The program generates a secure random password based on the length entered by the user.
+
+## 🚀 Features
+- User enters the password length.
+- Generates a random password.
+- Uses uppercase and lowercase letters.
+- Uses numbers (digits).
+- Easy to use and beginner-friendly.
+
+## 🛠️ Technologies Used
+- Python 3
+- random module
+- string module
+
+## ▶️ How to Run
+1. Open the project in VS Code.
+2. Run the Python file.
+3. Enter the desired password length.
+4. The program will generate and display a random password.
+
+## 📂 Example Output
+
+Enter password length: 10
+
+Generated Password: A7kP2mX9qL
+
+## 📚 Learning Outcomes
+- Importing Python modules
+- String manipulation
+- Random password generation
+- User input handling
+
+## 👩‍💻 Author
+Muhammad Abdullah Sajid
+
+## 📜 Internship
+DecodeLabs Python Internship – Project 3

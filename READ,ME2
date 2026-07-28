@@ -1,0 +1,11 @@
+# Expense Tracker
+
+A simple Python program to calculate total expenses.
+
+## Features
+- Add multiple expenses
+- Type 'done' to finish
+- Displays total spending
+
+## Language
+Python

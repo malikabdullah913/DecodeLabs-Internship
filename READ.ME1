@@ -1,0 +1,16 @@
+# Todo List
+
+## Description
+This is a simple Todo List application developed in Python for the DecodeLabs Internship.
+
+## Features
+- Add tasks
+- View tasks
+- Mark tasks as completed
+- Delete tasks
+
+## Technologies Used
+- Python
+
+## Author
+Muhammad Abdullah Sajid 
